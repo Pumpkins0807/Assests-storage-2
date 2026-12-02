@@ -303,11 +303,11 @@ select:focus,
 
 
 /* =====================================================
-   17. CAVES AND BEETLE AREAS
+   17. CAVE BACKGROUNDS
+   Confirmed selector: .cave-grid
 ===================================================== */
 
-#caves,
-#beetles {
+.cave-grid {
     background-image: url('https://i.pinimg.com/736x/57/a7/cd/57a7cdd4c86f3aef521146d88f20b4cf.jpg') !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
@@ -316,16 +316,12 @@ select:focus,
 
 
 /* =====================================================
-   18. DYNASTIES AND LOWER PAGE AREAS
+   18. MOUND BACKGROUNDS
+   Confirmed selectors: #fraMoundList, .mound-grid
 ===================================================== */
 
-#kingDynasty,
-#lionessDynasty,
-#cubDynasty,
-#dynasty,
-.dynasty,
-#pageBottom {
-    background-image: url('https://i.pinimg.com/736x/7c/8c/9d/7c8c9d8d0eb172dea94c51cf629b7b54.jpg') !important;
+#fraMoundList .mound-grid {
+    background-image: url('https://i.pinimg.com/736x/57/a7/cd/57a7cdd4c86f3aef521146d88f20b4cf.jpg') !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
     background-size: cover !important;
@@ -333,7 +329,26 @@ select:focus,
 
 
 /* =====================================================
-   19. FOOTER
+   19. DYNASTY COLLECTION
+   Confirmed selectors: #dynastycollection, .dynastylist
+===================================================== */
+
+#dynastycollection .dynastylist {
+    background-image: url('https://i.pinimg.com/736x/7c/8c/9d/7c8c9d8d0eb172dea94c51cf629b7b54.jpg') !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    border: 1px solid var(--gold) !important;
+    border-radius: 5px !important;
+}
+
+#dynastycollection .dynastylist a {
+    color: var(--cream) !important;
+}
+
+
+/* =====================================================
+   20. FOOTER
 ===================================================== */
 
 footer,
@@ -350,7 +365,7 @@ footer a,
 
 
 /* =====================================================
-   20. TEXT SELECTION
+   21. TEXT SELECTION
 ===================================================== */
 
 ::selection {
