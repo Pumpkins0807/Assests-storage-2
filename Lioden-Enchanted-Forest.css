@@ -1,0 +1,359 @@
+
+/* =====================================================
+   LIODEN — ENCHANTED FOREST THEME
+   Emerald • Sage • Antique Gold
+===================================================== */
+
+
+/* =====================================================
+   1. COLOR PALETTE
+===================================================== */
+
+:root {
+    --emerald: #174D38;
+    --emerald-dark: #103729;
+    --emerald-soft: #28664B;
+
+    --sage: #78947B;
+    --sage-light: #D9E2D2;
+    --sage-transparent: #78947BAA;
+
+    --gold: #C6A45A;
+    --gold-light: #E5D3A0;
+    --gold-transparent: #C6A45A99;
+
+    --cream: #F4F1E5;
+    --cream-dark: #E8E2D1;
+
+    --forest-text: #263D30;
+    --white: #FFFFFF;
+}
+
+
+/* =====================================================
+   2. MAIN BACKGROUND
+===================================================== */
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    background-image: url('https://i.pinimg.com/736x/70/71/b1/7071b1e5c64781afb5bbed1acc74982c.jpg') !important;
+    background-position: center top !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-attachment: fixed !important;
+    background-color: var(--emerald-dark) !important;
+}
+
+
+/* =====================================================
+   3. GLOBAL FONT
+   ORIGINAL LIODEN FONT
+===================================================== */
+
+html,
+body,
+body *,
+body *::before,
+body *::after {
+    font-family: Arial, Helvetica, sans-serif !important;
+}
+
+
+/* =====================================================
+   4. MAIN PANELS
+===================================================== */
+
+.panel,
+.panel-body,
+.col-md-9,
+.col-md-3 {
+    background-color: var(--cream) !important;
+    border-color: var(--gold) !important;
+    color: var(--forest-text) !important;
+}
+
+.panel-heading,
+.panel-footer {
+    background-color: var(--emerald) !important;
+    color: var(--cream) !important;
+    border-color: var(--gold) !important;
+}
+
+
+/* =====================================================
+   5. TABLES
+===================================================== */
+
+table {
+    border-color: var(--gold) !important;
+}
+
+th,
+.top,
+.bottom,
+.table .left {
+    background-color: var(--emerald) !important;
+    color: var(--cream) !important;
+    border-color: var(--gold) !important;
+}
+
+td {
+    border-color: var(--gold) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: var(--sage-light) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) {
+    background-color: var(--cream) !important;
+}
+
+
+/* =====================================================
+   6. NAVIGATION BAR
+===================================================== */
+
+.navbar,
+.navbar-default {
+    background-color: var(--emerald-dark) !important;
+    border-color: var(--gold) !important;
+}
+
+.navbar a,
+.navbar-default .navbar-nav > li > a,
+.navbar-brand {
+    color: var(--cream) !important;
+}
+
+.navbar a:hover,
+.navbar-default .navbar-nav > li > a:hover {
+    color: var(--gold-light) !important;
+    background-color: var(--emerald-soft) !important;
+}
+
+
+/* =====================================================
+   7. BREADCRUMBS
+===================================================== */
+
+.breadcrumb {
+    background-color: var(--sage-light) !important;
+    border: 1px solid var(--gold) !important;
+    color: var(--forest-text) !important;
+}
+
+.breadcrumb a {
+    color: var(--emerald) !important;
+}
+
+
+/* =====================================================
+   8. LINKS
+===================================================== */
+
+a {
+    color: var(--emerald-soft) !important;
+}
+
+a:hover {
+    color: #A27D35 !important;
+    text-decoration: underline !important;
+}
+
+
+/* =====================================================
+   9. BUTTONS
+===================================================== */
+
+.btn,
+button,
+input[type="submit"],
+input[type="button"] {
+    background-color: var(--emerald) !important;
+    color: var(--cream) !important;
+    border: 1px solid var(--gold) !important;
+}
+
+.btn:hover,
+button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background-color: var(--emerald-soft) !important;
+    color: var(--gold-light) !important;
+}
+
+
+/* =====================================================
+   10. INPUT FIELDS
+===================================================== */
+
+input,
+textarea,
+select,
+.form-control {
+    background-color: var(--cream) !important;
+    color: var(--forest-text) !important;
+    border: 1px solid var(--sage) !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+.form-control:focus {
+    border-color: var(--gold) !important;
+    box-shadow: 0 0 5px var(--gold-transparent) !important;
+}
+
+
+/* =====================================================
+   11. SIDEBAR
+===================================================== */
+
+#pageSidebar,
+#pageSidebar .panel,
+#pageSidebar .panel-body {
+    background-color: var(--cream) !important;
+    color: var(--forest-text) !important;
+    border-color: var(--gold) !important;
+}
+
+#pageSidebar .panel-heading {
+    background-color: var(--emerald) !important;
+    color: var(--cream) !important;
+}
+
+
+/* =====================================================
+   12. PROGRESS BARS
+===================================================== */
+
+.progress {
+    background-color: var(--sage-light) !important;
+}
+
+.progress-bar {
+    background-color: var(--emerald-soft) !important;
+    color: var(--cream) !important;
+}
+
+
+/* =====================================================
+   13. CHAT BOXES
+===================================================== */
+
+.chat-message,
+.chatbox,
+#chatMessageContainer {
+    background-color: var(--cream) !important;
+    color: var(--forest-text) !important;
+    border-color: var(--gold) !important;
+}
+
+.chat-message.pinned {
+    background-color: var(--sage-light) !important;
+    border-color: var(--gold) !important;
+}
+
+
+/* =====================================================
+   14. PROFILE CONTENT
+===================================================== */
+
+#fraProfileContent {
+    background-color: var(--cream) !important;
+    color: var(--forest-text) !important;
+    border-color: var(--gold) !important;
+}
+
+
+/* =====================================================
+   15. ALERTS AND NOTICES
+===================================================== */
+
+.alert {
+    background-color: var(--sage-light) !important;
+    color: var(--forest-text) !important;
+    border-color: var(--gold) !important;
+}
+
+.alert-success {
+    background-color: #DCE9D9 !important;
+}
+
+.alert-danger {
+    background-color: #F1DEDA !important;
+}
+
+
+/* =====================================================
+   16. EDIT AND SETTINGS AREAS
+===================================================== */
+
+.form-group,
+.well {
+    background-color: var(--cream) !important;
+    color: var(--forest-text) !important;
+    border-color: var(--gold) !important;
+}
+
+
+/* =====================================================
+   17. CAVES AND BEETLE AREAS
+===================================================== */
+
+#caves,
+#beetles {
+    background-image: url('https://i.pinimg.com/736x/57/a7/cd/57a7cdd4c86f3aef521146d88f20b4cf.jpg') !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+}
+
+
+/* =====================================================
+   18. DYNASTIES AND LOWER PAGE AREAS
+===================================================== */
+
+#kingDynasty,
+#lionessDynasty,
+#cubDynasty,
+#dynasty,
+.dynasty,
+#pageBottom {
+    background-image: url('https://i.pinimg.com/736x/7c/8c/9d/7c8c9d8d0eb172dea94c51cf629b7b54.jpg') !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+}
+
+
+/* =====================================================
+   19. FOOTER
+===================================================== */
+
+footer,
+.footer {
+    background-color: var(--emerald-dark) !important;
+    color: var(--cream) !important;
+    border-color: var(--gold) !important;
+}
+
+footer a,
+.footer a {
+    color: var(--gold-light) !important;
+}
+
+
+/* =====================================================
+   20. TEXT SELECTION
+===================================================== */
+
+::selection {
+    background-color: var(--emerald-soft) !important;
+    color: var(--cream) !important;
+}
