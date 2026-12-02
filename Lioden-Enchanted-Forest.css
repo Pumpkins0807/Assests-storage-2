@@ -302,50 +302,124 @@ select:focus,
 }
 
 
-/* =====================================================
-   17. CAVE BACKGROUNDS
-   Confirmed selector: .cave-grid
-===================================================== */
+/* =========================================
+   ENCHANTED FOREST — CAVE & ORGANIZATION TILES
+========================================= */
 
-.cave-grid {
+/* Tile backgrounds */
+#fraOrganizationBlock .cave-grid,
+#fraCaveList .cave-grid {
     background-image: url('https://i.pinimg.com/736x/57/a7/cd/57a7cdd4c86f3aef521146d88f20b4cf.jpg') !important;
-    background-position: center center !important;
-    background-repeat: no-repeat !important;
     background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-color: #174D38 !important;
+    border: 1px solid #C6A45A !important;
+    color: #F4F1E5 !important;
 }
 
+/* Hide original tile pictures */
+#fraOrganizationBlock .cave-grid img,
+#fraCaveList .cave-grid img {
+    display: none !important;
+}
 
-/* =====================================================
-   18. MOUND BACKGROUNDS
-   Confirmed selectors: #fraMoundList, .mound-grid
-===================================================== */
+/* Tile text */
+#fraOrganizationBlock .cave-grid,
+#fraCaveList .cave-grid,
+#fraOrganizationBlock .cave-grid *,
+#fraCaveList .cave-grid * {
+    color: #FFFFFF !important;
+    text-shadow: 1px 1px 3px #103729,
+                 0 0 5px #103729 !important;
+}
 
-#fraMoundList .mound-grid {
+/* Hover effect */
+#fraOrganizationBlock a:hover .cave-grid,
+#fraCaveList a:hover .cave-grid {
+    border-color: #E5D3A0 !important;
+    filter: brightness(1.15) !important;
+}
+
+/* =========================================
+   ENCHANTED FOREST — MOUND TILES
+========================================= */
+
+/* Mound tile backgrounds */
+.mound-grid {
     background-image: url('https://i.pinimg.com/736x/57/a7/cd/57a7cdd4c86f3aef521146d88f20b4cf.jpg') !important;
-    background-position: center center !important;
-    background-repeat: no-repeat !important;
     background-size: cover !important;
-}
-
-
-/* =====================================================
-   19. DYNASTY COLLECTION
-   Confirmed selectors: #dynastycollection, .dynastylist
-===================================================== */
-
-#dynastycollection .dynastylist {
-    background-image: url('https://i.pinimg.com/736x/7c/8c/9d/7c8c9d8d0eb172dea94c51cf629b7b54.jpg') !important;
-    background-position: center center !important;
+    background-position: center !important;
     background-repeat: no-repeat !important;
-    background-size: cover !important;
-    border: 1px solid var(--gold) !important;
-    border-radius: 5px !important;
+    background-color: #174D38 !important;
+    border: 1px solid #C6A45A !important;
+    color: #FFFFFF !important;
 }
 
-#dynastycollection .dynastylist a {
-    color: var(--cream) !important;
+/* Hide original mound pictures */
+.mound-grid img {
+    display: none !important;
 }
 
+/* Mound tile text */
+.mound-grid,
+.mound-grid * {
+    color: #FFFFFF !important;
+    text-shadow: 1px 1px 3px #103729,
+                 0 0 5px #103729 !important;
+}
+
+/* Hover effect */
+a:hover .mound-grid {
+    border-color: #E5D3A0 !important;
+    filter: brightness(1.15) !important;
+}
+
+/* =========================================
+   ENCHANTED FOREST — DYNASTY & PROFILE TILES
+========================================= */
+
+/* Dynasty tile backgrounds */
+#dynastycollection .dynastylist,
+.dynastylist {
+    background-color: #174D38 !important;
+    background-image: none !important;
+    border: 1px solid #C6A45A !important;
+    color: #F4F1E5 !important;
+}
+
+/* Dynasty headings and text */
+#dynastycollection .dynastylist h3,
+#dynastycollection .dynastylist .left,
+#dynastycollection .dynastylist .left *,
+.dynastylist h3,
+.dynastylist .left,
+.dynastylist .left * {
+    color: #F4F1E5 !important;
+}
+
+/* Dynasty links */
+#dynastycollection .dynastylist a,
+.dynastylist a {
+    color: #E5D3A0 !important;
+}
+
+/* Replace dynasty thumbnails with your chosen image */
+#dynastycollection .dynastylist img,
+.dynastylist img {
+    content: url('https://i.pinimg.com/736x/7c/8c/9d/7c8c9d8d0eb172dea94c51cf629b7b54.jpg') !important;
+    width: 100% !important;
+    max-width: 240px !important;
+    height: 50px !important;
+    object-fit: cover !important;
+}
+
+/* Hover effect */
+#dynastycollection .dynastylist:hover,
+.dynastylist:hover {
+    background-color: #28664B !important;
+    border-color: #E5D3A0 !important;
+}
 
 /* =====================================================
    20. FOOTER
