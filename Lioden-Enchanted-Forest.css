@@ -446,3 +446,16 @@ footer a,
     background-color: var(--emerald-soft) !important;
     color: var(--cream) !important;
 }
+
+/* =========================================
+   ENCHANTED FOREST — TRANSPARENT PAGE BACKGROUND
+========================================= */
+
+.container,
+#main,
+#content,
+.col-md-9,
+.col-md-3 {
+    background-color: transparent !important;
+    background-image: none !important;
+}
