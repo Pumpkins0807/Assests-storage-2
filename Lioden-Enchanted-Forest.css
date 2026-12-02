@@ -515,3 +515,35 @@ body a {
 body a:hover {
     color: #FFFFFF !important;
 }
+/* =========================================
+   ENCHANTED FOREST — SAGE SIDEBAR TEXT
+========================================= */
+
+#pageSidebar,
+#pageSidebar *,
+#pageSidebar a,
+#pageSidebar p,
+#pageSidebar span,
+#pageSidebar div,
+#pageSidebar li {
+    color: #78947B !important;
+}
+
+/* Sidebar headings */
+#pageSidebar h1,
+#pageSidebar h2,
+#pageSidebar h3,
+#pageSidebar h4 {
+    color: #174D38 !important;
+}
+
+/* Sidebar links */
+#pageSidebar a:hover {
+    color: #C6A45A !important;
+}
+
+/* Chat box readability */
+#pageSidebar .chatbox,
+#pageSidebar .chatbox * {
+    color: #78947B !important;
+}
