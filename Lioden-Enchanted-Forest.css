@@ -29,6 +29,46 @@
     --white: #FFFFFF;
 }
 
+/* =========================================
+   ENCHANTED FOREST — GIFT LOGO
+========================================= */
+
+.navbar {
+    position: relative !important;
+}
+
+.navbar-header {
+    height: 50px !important;
+    position: relative !important;
+}
+
+.navbar-brand {
+    width: 150px !important;
+    height: 150px !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: -15px !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    z-index: 1000 !important;
+}
+
+.navbar-brand img {
+    display: none !important;
+}
+
+.navbar-brand::after {
+    content: "" !important;
+    display: block !important;
+    width: 150px !important;
+    height: 150px !important;
+    background-image: url('https://pumpkins0807.github.io/Assests-storage-2/enchanted_forest_gift_logo.png') !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: contain !important;
+    transform: translateX(-45px) !important;
+}
+
 
 /* =====================================================
    2. MAIN BACKGROUND
