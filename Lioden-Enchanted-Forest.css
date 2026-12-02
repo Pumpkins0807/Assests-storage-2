@@ -459,3 +459,59 @@ footer a,
     background-color: transparent !important;
     background-image: none !important;
 }
+/* =========================================
+   ENCHANTED FOREST — WHITE TEXT FIX
+========================================= */
+
+/* Main content text */
+body,
+body p,
+body span,
+body div,
+body td,
+body li {
+    color: #FFFFFF;
+}
+
+/* Comments */
+#comments,
+#comments *,
+.comment,
+.comment *,
+.comment-box,
+.comment-box *,
+.comment-container,
+.comment-container * {
+    color: #FFFFFF !important;
+}
+
+/* Player information */
+#player,
+#player *,
+#fraProfileContent,
+#fraProfileContent * {
+    color: #FFFFFF !important;
+}
+
+/* Sidebar text */
+#pageSidebar,
+#pageSidebar * {
+    color: #FFFFFF !important;
+}
+
+/* Keep dark green headers with white text */
+.panel-heading,
+th,
+.top,
+.bottom {
+    color: #FFFFFF !important;
+}
+
+/* Keep links readable */
+body a {
+    color: #E5D3A0 !important;
+}
+
+body a:hover {
+    color: #FFFFFF !important;
+}
