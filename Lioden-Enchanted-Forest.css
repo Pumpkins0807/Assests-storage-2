@@ -365,7 +365,7 @@ select:focus,
 
 #fraOrganizationBlock .cave-grid,
 #fraCaveList .cave-grid {
-    min-height: 180px !important;
+    min-height: 130px !important;
     width: 100% !important;
 }
 
