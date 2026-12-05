@@ -80,11 +80,11 @@ body {
 }
 
 body {
-    background-image: url('https://i.pinimg.com/736x/70/71/b1/7071b1e5c64781afb5bbed1acc74982c.jpg') !important;
+    background-image: url('https://i.pinimg.com/736x/66/3b/27/663b278c109988e34a106955601f7c3e.jpg') !important;
     background-position: center top !important;
     background-repeat: no-repeat !important;
     background-size: cover !important;
-    background-attachment: fixed !important;
+    background-attachment: scroll !important;
     background-color: var(--emerald-dark) !important;
 }
 
@@ -349,7 +349,7 @@ select:focus,
 /* Tile backgrounds */
 #fraOrganizationBlock .cave-grid,
 #fraCaveList .cave-grid {
-    background-image: url('https://i.pinimg.com/736x/66/3b/27/663b278c109988e34a106955601f7c3e.jpg') !important;
+    background-image: url('https://i.pinimg.com/736x/0b/8b/3f/0b8b3f5e09fb00e8313e04b4afea29e0.jpg') !important;
     background-size: cover !important;
     background-position: center !important;
     background-repeat: no-repeat !important;
@@ -365,7 +365,7 @@ select:focus,
 
 #fraOrganizationBlock .cave-grid,
 #fraCaveList .cave-grid {
-    min-height: 130px !important;
+    min-height: 100px !important;
     width: 100% !important;
 }
 
