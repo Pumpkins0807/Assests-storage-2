@@ -358,10 +358,10 @@ select:focus,
     color: #F4F1E5 !important;
 }
 
-/* Hide original tile pictures */
-#fraOrganizationBlock .cave-grid img,
-#fraCaveList .cave-grid img {
-    display: none !important;
+#fraOrganizationBlock .cave-grid,
+#fraCaveList .cave-grid {
+    min-height: 180px !important;
+    width: 100% !important;
 }
 
 /* Tile text */
