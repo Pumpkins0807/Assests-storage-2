@@ -81,8 +81,8 @@ body {
 
 body {
     background-image: url('https://i.pinimg.com/736x/66/3b/27/663b278c109988e34a106955601f7c3e.jpg') !important;
-    background-position: center top !important;
-    background-repeat: no-repeat !important;
+    background-position: center 50% !important;
+    background-repeat: repeat !important;
     background-size: cover !important;
     background-attachment: scroll !important;
     background-color: var(--emerald-dark) !important;
